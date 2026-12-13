@@ -1,0 +1,17 @@
+{
+  "name": "open-lang",
+  "private": true,
+  "packageManager": "pnpm@11.0.3",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "preview": "turbo run preview"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.14"
+  }
+}
